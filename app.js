@@ -62,3 +62,49 @@ if(position !== -1) {
 } else {
     console.log('Product not found')
 }
+
+// Activity 12 Remove Out-of-Stock Products
+console.log('\nActivity12 - Remove Out-of-Stock Products (using filter)')
+const inStockProducts = products.filter(product => product.inStock === true)
+console.log(`In-Stock Products (${inStockProducts.length}):`)
+inStockProducts.forEach(product => {
+    console.log(`- ${product.name} (Qty: ${product.quantity})`)
+})
+
+// Activity 13 Add GST
+console.log('\nActivity13 - Add GST (18% using map)')
+const productsWithGST = products.map(product => ({
+    name: product.name,
+    price: product.price,
+    gst: (product.price * 0.18).toFixed(2),
+    priceWithGST: (product.price + (product.price * 0.18)).toFixed(2)
+}))
+productsWithGST.forEach(product => {
+    console.log(`${product.name} - ₹${product.price} + GST ₹${product.gst} = ₹${product.priceWithGST}`)
+})
+
+// Activity 14 Top 3 Cheapest Products
+console.log('\nActivity14 - Top 3 Cheapest Products')
+const top3Cheapest = [...products].sort((a, b) => a.price - b.price).slice(0, 3)
+top3Cheapest.forEach((product, index) => {
+    console.log(`${index + 1}. ${product.name} - ₹${product.price}`)
+})
+
+// Activity 15 Generate Bill Summary
+console.log('\nActivity15 - Generate Bill Summary (using reduce)')
+const billSummary = products.reduce((summary, product) => {
+    const itemTotal = product.price * product.quantity
+    const itemGST = itemTotal * 0.18
+    return {
+        subtotal: summary.subtotal + itemTotal,
+        gst: summary.gst + itemGST,
+        total: summary.total + itemTotal + itemGST
+    }
+}, { subtotal: 0, gst: 0, total: 0 })
+
+console.log('===== BILL SUMMARY =====')
+console.log(`Subtotal: ₹${billSummary.subtotal.toFixed(2)}`)
+console.log(`GST (18%): ₹${billSummary.gst.toFixed(2)}`)
+console.log(`---------`)
+console.log(`Total: ₹${billSummary.total.toFixed(2)}`)
+console.log('========================')
