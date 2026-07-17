@@ -1,28 +1,75 @@
 {
- "bookings": [
- {
- "id": 1,
- "customer": "Rahul",
- "sport": "Football",
- "hours": 2,
- "amount": 2400,
- "status": "Confirmed"
- },
- {
- "id": 2,
- "customer": "Priya",
- "sport": "Cricket",
- "hours": 3,
- "amount": 3600,
- "status": "Pending"
- },
- {
- "id": 3,
- "customer": "Arun",
- "sport": "Football",
- "hours": 1,
- "amount": 1200,
- "status": "Confirmed"
- }
- ]
+  "bookings": [
+    {
+      "id": "1",
+      "customer": "Rahul",
+      "sport": "Football",
+      "hours": 2,
+      "amount": 2400,
+      "status": "Confirmed"
+    },
+    {
+      "id": "2",
+      "customer": "Priya",
+      "sport": "Cricket",
+      "hours": 3,
+      "amount": 3600,
+      "status": "Pending"
+    },
+    {
+      "id": "3",
+      "customer": "Arun",
+      "sport": "Football",
+      "hours": 1,
+      "amount": 1200,
+      "status": "Confirmed"
+    },
+    {
+      "id": "q81AxU8POko"
+    },
+    {
+      "id": "Q_of81AYvNs"
+    },
+    {
+      "id": "P3LSd3gIK_Q",
+      "customer": "Uday",
+      "sport": "Cricket",
+      "hours": 2,
+      "amount": 2400,
+      "status": "Confirmed"
+    },
+    {
+      "id": "SRJ3FzqLXtU",
+      "customer": "Uday",
+      "sport": "Cricket",
+      "hours": 2,
+      "amount": 2400,
+      "status": "Confirmed"
+    },
+    {
+      "id": "lxb-gAACNi0",
+      "customer": "ram",
+      "sport": "Cricket",
+      "hours": 2,
+      "amount": 2400,
+      "status": "Confirmed"
+    },
+    {
+      "id": "8TT_iWoNDg0",
+      "customer": "ram",
+      "sport": "Cricket",
+      "hours": 2,
+      "amount": 2400,
+      "status": "Confirmed"
+    },
+    {
+      "id": "DndgCJxTv9s",
+      "customer": "Bharat",
+      "sport": "Cricket",
+      "hours": 2,
+      "amount": 2400,
+      "status": "Confirmed"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }

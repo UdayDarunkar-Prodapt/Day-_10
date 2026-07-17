@@ -1,6 +1,6 @@
 export async function addBooking(booking)
 {
-    const response = await fetch("http://localhost:3000/booking",{
+    const response = await fetch("http://localhost:3000/bookings",{
         method : "POST",
         headers:{
             "Content-Type" : "application/json"
@@ -13,7 +13,9 @@ export async function addBooking(booking)
     {
         console.log("Error fetching the api ")
     }
+const bookig = await response.json()
+console.log("Booking added successfuly")
+return booking
 
-    
 
 }
